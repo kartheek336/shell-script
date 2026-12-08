@@ -1,8 +1,6 @@
 #!/bin/bash
-echo "enter a number"
-read a
-echo "enter a number"
-read b
+a=20
+b=30
 if ($a > $b)
 then
     echo "a is greater"
